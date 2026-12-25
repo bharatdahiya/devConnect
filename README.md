@@ -1,6 +1,6 @@
-# DevTinder – Backend
+# DevConnect – Backend
 
-REST API for **DevTinder**, a "Tinder for developers" app. Developers create profiles, browse a feed of other developers, send *interested* / *ignored* signals, and match when interest is mutual. Premium memberships are sold through Razorpay.
+REST API for **DevConnect**, a "Connect with developers" app. Developers create profiles, browse a feed of other developers, send *interested* / *ignored* signals, and match when interest is mutual. Premium memberships are sold through Razorpay.
 
 ## Tech Stack
 
